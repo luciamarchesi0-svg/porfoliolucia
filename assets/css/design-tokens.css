@@ -1,0 +1,40 @@
+/* LM V5 — design tokens. Change colours, type, spacing and motion here only. */
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/newsreader-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Newsreader";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/newsreader-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/inter-tight-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/inter-tight-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/inter-tight-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/inter-latin-500-normal.woff2") format("woff2")}
+
+:root{
+  /* colour */
+  --color-burgundy:#641E2C; --color-ivory:#F2EFE8; --color-paper:#FAF8F4; --color-ink:#191817;
+  --color-stone:#DED9D0; --color-muted:#918B82; --color-white:#FFFFFF;
+  --color-ink-soft:#57514A;            /* secondary text, AA on ivory */
+  --color-rule:rgba(25,24,23,.2);      /* hairlines */
+  /* type */
+  --font-mark:"Newsreader","Cormorant Garamond",Georgia,serif;
+  --font-head:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+  --font-ui:"Inter","Helvetica Neue",Arial,sans-serif;
+/* Refined typography scale */
+
+--fs-head:clamp(36px,4.6vw,80px);
+--fs-title:clamp(32px,3.6vw,64px);
+--fs-lead:clamp(19px,1.6vw,26px);
+--fs-body:clamp(15px,1.1vw,17px);
+--fs-meta:13px;
+
+  /* space */
+  --s-8:8px; --s-12:12px; --s-16:16px; --s-24:24px; --s-32:32px; --s-48:48px; --s-64:64px; --s-96:96px; --s-128:128px;
+  --section:clamp(64px,9vw,144px);
+  --gutter:clamp(16px,2.2vw,40px);
+  --gap:clamp(8px,1.1vw,20px);
+  --header-h:56px;
+  --radius:0;
+  /* motion */
+  --duration-fast:180ms; --duration-medium:350ms; --duration-slow:650ms;
+  --ease-editorial:cubic-bezier(.22,1,.36,1);
+}
+@media (max-width:1024px){:root{--gutter:clamp(16px,3vw,32px)}}
+@media (max-width:700px){:root{--gutter:16px;--header-h:52px;--fs-meta:11.5px}}

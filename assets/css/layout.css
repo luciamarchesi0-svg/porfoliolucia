@@ -1,0 +1,15 @@
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.pad{padding-inline:var(--gutter)}
+.sec{padding-block:var(--section)}
+.sec--tight{padding-block:clamp(40px,6vw,96px)}
+main{display:block}
+.page-top{padding-top:calc(var(--header-h) + clamp(48px,7vw,112px))}
+/* staggered headline: line 1 flush at col 4, following lines indented (Alter Ego logic) */
+.stag{grid-column:1/-1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.stag__label{grid-column:1/4;align-self:start;padding-top:.6em}
+.stag__h{grid-column:4/13}
+.stag__h span{display:block}
+.stag__h .i1{padding-left:0}
+.stag__h .i2{padding-left:clamp(0px,18.5vw,360px)}
+.stag__h .i3{padding-left:clamp(0px,18.5vw,360px)}
+.stag__side{grid-column:4/13;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));column-gap:var(--gap);margin-top:clamp(28px,4vw,64px)}
