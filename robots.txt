@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luciamarchesi.com/sitemap.xml
